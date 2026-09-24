@@ -93,7 +93,7 @@ Main training settings:
 ```text
 Learning rate: 2e-5
 Batch size: 16
-Epochs: 3
+Epochs: 4
 Maximum sequence length: 128
 Weight decay: 0.01
 ```
