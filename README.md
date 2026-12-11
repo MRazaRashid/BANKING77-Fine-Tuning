@@ -114,7 +114,8 @@ Local inference can run on CPU, although it may be slower.
 Open PowerShell in the project folder:
 
 ```powershell
-cd "D:\My Projects\BANKING77-Fine-Tuning"
+git clone https://github.com/MRazaRashid/BANKING77-Fine-Tuning.git
+cd BANKING77-Fine-Tuning
 ```
 
 Create a virtual environment:
@@ -311,7 +312,7 @@ Make sure `banking777_model` contains `config.json` and that `config.json` conta
 "model_type": "distilbert"
 ```
 
-Your current project uses:
+Current project uses:
 
 ```python
 MODEL_DIR = "./banking777_model"
